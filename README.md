@@ -1,5 +1,7 @@
 # blog
 
+2026-12-31 [A tribute to Explicit](DemosceneNaid.md)
+
 2026-12-12 [Reverse engineering of a DOS app](DemoDisassembly.md)
 
 2026-09-06 [About leap seconds and achieving goals](LeapSecond.md)
