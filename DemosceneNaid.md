@@ -21,13 +21,13 @@ and a total banger of a rave dance. The history part was cool, maybe the best, e
 historically correct. This demo became my fav, I watched it over and over and couldn't get enough.
 
 Somehow, the idea of recreating the demo slowly started possessing me. It is definitely a coding masterpiece,
-and copying the masters is how people improve their skills. And I was also super curious whether Java
+and recreating the works of the masters is part of learning the craft. And I was also super curious whether Java
 could be used for this [4]. Demos are demanding in everything - graphics, sound, perfect timing. I wanted to try.
 
 ![fish are happy](uploads/demo96_fish.png)
 
 And I didn't have any idea what to do, but I knew I needed a dot, so we put a dot on the BufferedImage,
-which then was painted to the Swing JFrame. It became a 2D AWT bitmap library, already evolved through three versions
+which then was painted to the Swing JFrame. It became a bitmap library, already evolved through three versions
 as of today. Sound was essential too, and it was a great luck that the Java runtime has a powerful
 audio synthesizer, Gervill, that could handle all the real-time mixing during S3M playback.
 And the 3D code was also an exciting journey of exploring the amazing JavaFX and repeating all its logic
@@ -58,7 +58,7 @@ Besides the compo version 0.97, there exists a release version 1.02. It contains
 and a hidden manga part. I don't know how to activate this easter egg. Do you know? Please leave a comment below.
 
 There are no square brackets in the font, and the instruction `Mov ch,ss:bx` looks strange. Something that
-noticed a long time ago finally got an explanation.
+was noticed a long time ago finally got an explanation.
 
 Scenes were rendered in true color and postprocessed with 2D effects (blur, fade). To fit the colors into the 256 limit,
 each scene had two main colors (black/darkred/brightred in the warp scene, darkpurple/brightpurple in the logo)
